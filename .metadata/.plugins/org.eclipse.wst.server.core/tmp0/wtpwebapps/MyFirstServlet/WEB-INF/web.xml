@@ -1,0 +1,20 @@
+
+<web-app>
+    <display-name>MyFirstServlet</display-name>
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+        <welcome-file>index.jsp</welcome-file>
+        <welcome-file>index.htm</welcome-file>
+        <welcome-file>default.html</welcome-file>
+        <welcome-file>default.jsp</welcome-file>
+        <welcome-file>default.htm</welcome-file>
+    </welcome-file-list>
+    <servlet>
+        <servlet-name>DateTimeServlet</servlet-name>
+        <servlet-class>DateTimeServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DateTimeServlet</servlet-name>
+        <url-pattern>/DateTimeServlet</url-pattern>
+    </servlet-mapping>
+</web-app>

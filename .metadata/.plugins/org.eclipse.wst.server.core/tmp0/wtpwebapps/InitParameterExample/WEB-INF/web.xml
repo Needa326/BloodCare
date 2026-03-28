@@ -1,0 +1,18 @@
+<web-app>
+    <servlet>
+    <init-param>
+    <param-name>emailId</param-name>
+    <param-value>scabhopal98@gmail.com</param-value>
+    </init-param>
+    <init-param>
+    <param-name>phoneno</param-name>
+    <param-value>0755-4271659</param-value>
+    </init-param>
+        <servlet-class>in.scalive.initparademo.MyContactServlet1</servlet-class>
+        <servlet-name>MyContactServlet1</servlet-name>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MyContactServlet1</servlet-name>
+        <url-pattern>/MyContactServlet1</url-pattern>
+    </servlet-mapping>
+</web-app>
