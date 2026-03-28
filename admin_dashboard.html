@@ -1,0 +1,44 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Admin Dashboard</h1>
+      <nav>
+        <ul>
+          <li><a href="manage_donors.html">Manage Donors</a></li>
+          <li><a href="manage_requests.html">Blood Requests</a></li>
+          <li><a href="blood_stock.html">Blood Stock</a></li>
+          <li><a href="../index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+    <br />
+    <section class="dashboard">
+      <div class="card">
+        <h2>Total Donors</h2>
+        <p id="donorCount">Loading...</p>
+      </div>
+
+      <div class="card">
+        <h2>Pending Blood Requests</h2>
+        <p id="requestCount">Loading...</p>
+      </div>
+
+      <div class="card">
+        <h2>Blood Stock Available</h2>
+        <p id="bloodStock">Loading...</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 BloodSync | All Rights Reserved</p>
+    </footer>
+
+    <script src="../../Javascript/admin_dashboard.js"></script>
+  </body>
+</html>

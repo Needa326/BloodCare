@@ -1,0 +1,92 @@
+<web-app xmlns="http://java.sun.com/xml/ns/javaee"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+         http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+	version="3.0">
+	<listener>
+		<listener-class>in.bloodsync.dbutil.DBListener</listener-class>
+	</listener>
+	<context-param>
+		<param-name>url</param-name>
+		<param-value>jdbc:mysql://localhost:3306/bloodsync</param-value>
+	</context-param>
+	<context-param>
+		<param-name>username</param-name>
+		<param-value>root</param-value>
+	</context-param>
+	<context-param>
+		<param-name>password</param-name>
+		<param-value>Needa@123</param-value>
+	</context-param>
+	<servlet>
+		<servlet-name>DonorServlet</servlet-name>
+		<servlet-class>in.bloodsync.servlet.DonorServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DonorServlet</servlet-name>
+		<url-pattern>/DonorServlet</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>HospitalRequestServlet</servlet-name>
+		<servlet-class>in.bloodsync.servlet.HospitalRequestServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>HospitalRequestServlet</servlet-name>
+		<url-pattern>/HospitalRequestServlet</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminLoginServlet</servlet-name>
+		<servlet-class>in.bloodsync.servlet.AdminLoginServlet</servlet-class>
+		<init-param>
+			<param-name>admin_email</param-name>
+			<param-value>admin@gmail.com</param-value>
+		</init-param>
+		<init-param>
+			<param-name>admin_password</param-name>
+			<param-value>admin</param-value>
+		</init-param>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminLoginServlet</servlet-name>
+		<url-pattern>/AdminLoginServlet</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminDashboard</servlet-name>
+		<servlet-class>in.bloodsync.servlet.api.AdminDashboard</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminDashboard</servlet-name>
+		<url-pattern>/AdminDashboard</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ManageDonors</servlet-name>
+		<servlet-class>in.bloodsync.servlet.api.ManageDonors</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ManageDonors</servlet-name>
+		<url-pattern>/ManageDonors</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ManageBloodRequest</servlet-name>
+		<servlet-class>in.bloodsync.servlet.api.ManageBloodRequest</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ManageBloodRequest</servlet-name>
+		<url-pattern>/ManageBloodRequest</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ManageBloodStock</servlet-name>
+		<servlet-class>in.bloodsync.servlet.api.ManageBloodStock</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ManageBloodStock</servlet-name>
+		<url-pattern>/ManageBloodStock</url-pattern>
+	</servlet-mapping>
+
+</web-app>
