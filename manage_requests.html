@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Blood Requests</title>
+    <link rel="stylesheet" href="../../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Manage Blood Requests</h1>
+      <nav>
+        <ul>
+          <li><a href="admin_dashboard.html">Dashboard</a></li>
+          <li><a href="manage_donors.html">Manage Donors</a></li>
+          <li><a href="blood_stock.html">Blood Stock</a></li>
+          <li><a href="../index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="content">
+      <h2>All Blood Requests</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Request ID</th>
+            <th>Hospital</th>
+            <th>Blood Type</th>
+            <th>Requested Units</th>
+            <th>Urgency</th>
+            <th>Status</th>
+            <th>Request Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="requestTableBody">
+          <!-- Blood request data will be loaded dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <script src="../../Javascript/manage_requests.js"></script>
+  </body>
+</html>

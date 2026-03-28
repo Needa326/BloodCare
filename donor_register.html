@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donor Registration</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Donor Registration</h1>
+    </header>
+
+    <section class="form-container">
+      <form action="../DonorServlet" method="post" onsubmit="return validateForm()">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="blood_type">Blood Type:</label>
+        <select id="blood_type" name="blood_type" required>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+        </select>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" required />
+
+        <label for="contact">Contact Number:</label>
+        <input type="number" id="contact" name="contact" required />
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+	<script src="../Javascript/validation/donor_register.js"></script>
+    <footer>
+      <p>&copy; 2025 BloodSync | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
